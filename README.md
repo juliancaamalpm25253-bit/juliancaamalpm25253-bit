@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡hola! Soy julian antonio caamal chable 👋
 
-<!--
-**juliancaamalpm25253-bit/juliancaamalpm25253-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 sobre mi
+-🔭 Actualmente estoy estudiando en el Clegio de Estudios Cientificos y Tecnologicos del Estado de Campeche Plantel Pomuch en la especialidad de programacion.
 
-Here are some ideas to get you started:
+-🌱 Estoy aprendiendo a programar en el leguaje de Python y a utilisar la terminal en Linux Mint.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ### 🔨🎒 herramientas en mi mochila
+  - **Sistemas** Linux Min
+  - **control de versiones:** Git y GitHub
+  - **Aprendiendo ahora:** logica de programacion
+
+  ---
+  *"Mitrabajo en una sola linea:Deprimente"*
